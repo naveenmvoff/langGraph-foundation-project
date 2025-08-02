@@ -5,7 +5,8 @@ langgraph-checkpoint-sqlite
 langsmith
 langchain-community
 langchain-core
-langchain-openai
+# langchain-openai  #added gemini
+langchain-google-genai
 notebook
 tavily-python
 wikipedia
